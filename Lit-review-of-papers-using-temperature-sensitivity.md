@@ -1,5 +1,7 @@
 Papers to review are those listed below and those [here](https://drive.google.com/drive/folders/1jzp4KiiFt5duJ0CO42BmEyruCKLG_-G3?usp=sharing). This folder contains a couple that are not about declining sensitivities or about the issue itself, but is mostly papers using sensitivities and our goal is to evaluate if they may have this issue where the change in sensitivity is not biologically real. 
 
+We're especially interested in papers beyond phenology, so please remember to review those and take extra time with them!
+
 On 26 December 2019 Lizzie did a search of ISI:
 
 ISI Search (Harvard version): You searched for: TOPIC: ("temperature sensitivit*") AND TOPIC: (weaken* OR declin*) AND TOPIC: (climate change)
@@ -20,3 +22,12 @@ Timespan: All years. Indexes: SCI-EXPANDED, SSCI, A&HCI, CPCI-S, CPCI-SSH, BKCI-
 1. Yin, Y., P. Ciais, F. Chevallier, W. Li, A. Bastos, S. L. Piao, T. Wang, and H. Y. Liu. 2018. Changes in the response of the northern hemisphere carbon uptake to temperature over the last three decades. Geophysical Research Letters 45:4371–4380.
 
 I also looked at the 19 papers that have cited Gusewell, and pulled some papers from there. 
+
+And some more to review:
+1. [New insights on plant phenological response to temperature revealed from long‐term widespread observations in China](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.14002)
+1. [Trends and Variability in Temperature Sensitivity of Lilac Flowering Phenology](https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2017JG004181)
+1. [Temperature sensitivity of spring vegetation phenology correlates to within-spring warming speed over the Northern Hemisphere](https://www.sciencedirect.com/science/article/pii/S1470160X14005275)
+1. [Recent Warming Has Resulted in Smaller Gains in Net Carbon Uptake in Northern High Latitudes](https://journals.ametsoc.org/doi/10.1175/JCLI-D-18-0653.1)
+1. [Temperature sensitivities of extracellular enzyme Vmax and Km across thermal environments.](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.14045)
+1. [Changes in the Response of the Northern Hemisphere Carbon Uptake to Temperature Over the Last Three Decades](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018GL077316)
+1. [Rate of warming affects temperature sensitivity of anaerobic peat decomposition and greenhouse gas production.](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.13839)
