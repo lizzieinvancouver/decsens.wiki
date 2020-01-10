@@ -1,6 +1,6 @@
 Papers to review are those listed below and those [here](https://drive.google.com/drive/folders/1jzp4KiiFt5duJ0CO42BmEyruCKLG_-G3?usp=sharing). This folder contains a couple that are not about declining sensitivities or about the issue itself, but is mostly papers using sensitivities and our goal is to evaluate if they may have this issue where the change in sensitivity is not biologically real. 
 
-We're especially interested in papers beyond phenology, so please remember to review those and take extra time with them!
+We're especially interested in papers beyond plant phenology, so please remember to review those and take extra time with them!
 
 On 26 December 2019 Lizzie did a search of ISI:
 
@@ -24,6 +24,9 @@ Timespan: All years. Indexes: SCI-EXPANDED, SSCI, A&HCI, CPCI-S, CPCI-SSH, BKCI-
 I also looked at the 19 papers that have cited Gusewell, and pulled some papers from there. 
 
 And some more to review:
+1. [Temporal shifts and temperature sensitivity of avian spring migratory phenology: a phylogenetic meta-analysis.](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2656.12612)
+1. [Changes in spring arrival dates and temperature sensitivity of migratory birds over two centuries.](https://link.springer.com/article/10.1007%2Fs00484-017-1305-5)
+1. [Phenological sensitivity to climate change is higher in resident than in migrant bird populations among European cavity breeders.](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.14160)
 1. [New insights on plant phenological response to temperature revealed from long‐term widespread observations in China](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.14002)
 1. [Trends and Variability in Temperature Sensitivity of Lilac Flowering Phenology](https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2017JG004181)
 1. [Temperature sensitivity of spring vegetation phenology correlates to within-spring warming speed over the Northern Hemisphere](https://www.sciencedirect.com/science/article/pii/S1470160X14005275)
