@@ -17,6 +17,4 @@ Timespan: All years. Indexes: SCI-EXPANDED, SSCI, A&HCI, CPCI-S, CPCI-SSH, BKCI-
 1. Wang, T., C. Ottle, S. S. Peng, I. A. Janssens, X. Lin, B. Poulter, C. Yue, and P. Ciais. 2014. The influence of local spring temperature variance on temperature sensitivity of spring phenology. Global Change Biology 20:1473–1480.
 1. Yin, Y., P. Ciais, F. Chevallier, W. Li, A. Bastos, S. L. Piao, T. Wang, and H. Y. Liu. 2018. Changes in the response of the northern hemisphere carbon uptake to temperature over the last three decades. Geophysical Research Letters 45:4371–4380.
 
-
-
-I also looked at the 19 papers that have cited Gusewell. 
+I also looked at the 19 papers that have cited Gusewell, and pulled some papers from there. 
