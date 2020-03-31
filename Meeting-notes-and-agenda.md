@@ -5,3 +5,4 @@
 1. Go through issues to see what we can wrap up!
 1. Journals ... Lizzie was thinking: Science, Nature, (NCC?), BioLetters, New Phytologist .... other creative ideas?
 1. Authorship order: I asked Jonathan A. if he wanted second or last as he has done a lot of math, but Cat has done a lot too. Do people feel strongly? Now is your chance to speak up!
+1. Has anyone figured out what the theme song is?
