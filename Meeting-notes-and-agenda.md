@@ -4,3 +4,4 @@
 1. Edits to ms, I think I get most of them, but could use help with caption to Figure 1.
 1. Go through issues to see what we can wrap up!
 1. Journals ... Lizzie was thinking: Science, Nature, (NCC?), BioLetters, New Phytologist .... other creative ideas?
+1. Authorship order ... 
